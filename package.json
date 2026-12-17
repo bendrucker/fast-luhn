@@ -4,7 +4,8 @@
   "description": "A fast Luhn algorithm for validating credit cards",
   "main": "index.js",
   "scripts": {
-    "test": "standard && tape test.js"
+    "test": "standard && tape test.js",
+    "test:property": "tape property-test.mjs"
   },
   "repository": {
     "type": "git",
@@ -24,6 +25,7 @@
   },
   "homepage": "https://github.com/bendrucker/fast-luhn",
   "devDependencies": {
+    "@hegeldev/hegel": "^0.6.7",
     "standard": "^17.0.0",
     "tape": "^5.0.1",
     "tsd": "^0.33.0"
